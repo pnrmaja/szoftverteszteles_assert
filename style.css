@@ -1,0 +1,45 @@
+body {
+font-family: Arial, sans-serif;
+background-color: #e8f5f1;
+margin: 0;
+padding: 0;
+}
+
+main {
+max-width: 600px;
+margin: 80px auto;
+padding: 30px;
+background-color: white;
+border-radius: 15px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+color: #00695c;
+text-align: center;
+}
+
+button {
+display: block;
+margin: 20px auto;
+padding: 12px 24px;
+border: none;
+border-radius: 8px;
+background-color: #00796b;
+color: white;
+font-size: 16px;
+cursor: pointer;
+}
+
+button:hover {
+background-color: #005f56;
+}
+
+#eredmeny {
+margin-top: 20px;
+padding: 15px;
+border: 1px solid #ddd;
+border-radius: 8px;
+background-color: #f9f9f9;
+min-height: 50px;
+}
